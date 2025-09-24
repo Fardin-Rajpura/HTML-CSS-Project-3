@@ -1,0 +1,333 @@
+@font-face {
+    font-family: 'Urbanist';
+    src: url(./font/Urbanist-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Jos';
+    src: url(./font/JosefinSans-Medium.ttf);
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'Urbanist';
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.w-1140{
+    width: 1140px;
+    margin: auto;
+
+}
+.wrap{
+    flex-wrap: wrap;
+}
+
+.flex-1 {
+    display: flex;
+}
+
+.flex-direction {
+    display: flex;
+    flex-direction: column !important;
+}
+
+.flex {
+    display: flex;
+    justify-content:space-evenly;
+}
+
+.item-cen {
+    align-items: center !important;
+}
+
+/* nav bar :start */
+
+.pos-stic {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 3;
+}
+
+.bg {
+    background: rgba(74, 124, 210, 0.1);
+    width: 100%;
+}
+
+.nav-main {
+    padding: 30px 0px 30px 0px;
+    
+}
+
+.logo img {
+    width: 100%;
+    margin-left: -50px;
+}
+
+.menu ul {
+    margin: 0px 0px;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu ul li a i {
+    font-size: 10px;
+    padding-left: 5px;
+}
+
+.menu ul li a {
+    color: #000;
+    font-family: 'Jos';
+    display: block;
+    font-size: 20px;
+    padding-right: 28px;
+    
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    min-width: 200%;
+    background: #fff;
+    box-shadow: 0px 0px 8px 0px #555;
+    border-radius: 10px;   
+}
+
+.dropdown li {
+    padding: 8px 10px;
+    left: 0;
+}
+
+.dropdown li a {
+    transition: 1s;
+}
+
+.dropdown li a:hover {
+    color: #4a7cd2;
+
+}
+
+.menu li:hover>ul {
+    display: block;
+}
+
+.button a {
+    padding: 12px 20px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 10px;
+    letter-spacing: 1px;
+    background: #4a7cd2;
+    transition: 0.2s;
+    margin-right: 30px;
+
+}
+
+.button i {
+    font-size: 20px;
+    color: #93a0a6;
+}
+
+.button a:hover {
+    background: #294e8e;
+    color: #fff;
+}
+
+/* nav bar :end */
+
+/* hero section :start */
+
+.hero-main{
+    text-align: center;
+    padding: 100px 0px;
+}
+
+.hero-main h2{
+    text-align: center;
+    align-items: center;
+    font-size: 60px;
+    letter-spacing: 1px;
+    font-family: 'Jos'; 
+    color: #10244b;
+    margin-bottom: 20px;
+}
+
+.border{
+    border-bottom: 1px solid #929292;
+    width: 1140px;
+}
+
+.hero-main ul{
+    margin: 20px 0px;
+}
+
+.hero-main ul li{
+    display: inline;
+}
+
+.hero-main ul li a{
+    color: #555;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.hero-main ul li{
+    color: #10244b;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+
+
+.hero-main ul li a i{
+    color: #4a7cd2;   
+}
+
+/* hero section :end */
+
+
+/* second hero section :start */
+
+.sec-main{
+    margin: 100px 0px 150px 0px;
+    position: relative;
+}
+
+.imag img{
+    width: 500px;
+    border-radius: 10px;
+}
+
+.imag-2 img{
+    width: 250px;
+    border-radius: 10px;
+    position: absolute;
+    margin: 140px 0px 0px -190px;
+    
+}
+
+.sec-con{
+    margin-left: 100px;
+    margin-top: 50px;
+}
+
+.sec-con span{
+    color: #4a7cd2;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.sec-con h2{
+    margin-top: 20px;
+    font-size: 38px;
+    line-height: 40px;
+    color: #10244b;
+    font-family: 'Jos';
+    letter-spacing: 1px;
+
+}
+
+.sec-con p{
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    color: #929292;
+    margin: 20px 0px 0px 0px;
+    line-height: 30px;
+}
+
+/* second hero section :end */
+
+/* therd hero section :start */
+
+.therd-main{
+    margin: 0px 0px 20px 0px;
+}
+
+.card{
+    border: 2px solid #cecece5d;
+    border-radius: 20px;
+    width: 23vw;
+    padding: 40px;
+}
+
+.card h4{
+    font-size: 20px;
+    color: #10244b;
+    margin: 0px 0px 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.card p{
+    font-size: 16px;
+    color: #929292;
+    letter-spacing: 1px;
+    line-height: 20px;
+
+}
+
+/* therd hero section :end */
+
+/* for hero section :start */
+.bg-hero{
+    background: #072769;
+    color: #fff;
+}
+
+.for-main{
+    margin:130px 0px;
+    padding: 0px;
+    position: relative;
+}
+
+.for-main p{
+    font-size: 16px;
+    margin: 0px 0px 16px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.for-main h2{
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0px 0px 10px;
+    letter-spacing: 1px;
+     font-family: 'Jos';
+}
+
+.for-main ul li {
+    padding: 10px 0px 0px 0px;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.for-main ul li i{
+    color: #4a7cd2;
+    padding-right: 20px;
+
+}
+
+.for-img img{
+    width: 700px;
+    overflow: hidden;
+    position: absolute;
+
+    margin: -398px 0px 0px 626px;
+
+}
+
+
+/* for hero section :end */

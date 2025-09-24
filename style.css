@@ -1,0 +1,857 @@
+@font-face {
+    font-family: 'Urbanist';
+    src: url(./font/Urbanist-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Jos';
+    src: url(./font/JosefinSans-Medium.ttf);
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'Urbanist';
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.w-1140 {
+    width: 1140px;
+    margin: auto;
+}
+
+.flex-1 {
+    display: flex;
+}
+
+.flex-direction {
+    display: flex;
+    flex-direction: column !important;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+.item-cen {
+    align-items: center !important;
+}
+
+/* nav bar :start */
+
+.pos-stic {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 3;
+}
+
+.bg {
+    background: rgba(74, 124, 210, 0.1);
+    width: 100%;
+}
+
+.nav-main {
+    padding: 30px 0px 30px 0px;
+    margin: 0px 140px 0px 140px;
+}
+
+.logo img {
+    width: 100%;
+    margin-left: -50px;
+}
+
+.menu ul {
+    margin: 0px 0px;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu ul li a i {
+    font-size: 10px;
+    padding-left: 5px;
+}
+
+.menu ul li a {
+    color: #000;
+    font-family: 'Jos';
+    display: block;
+    font-size: 20px;
+    padding-right: 28px;
+    
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    min-width: 200%;
+    background: #fff;
+    box-shadow: 0px 0px 8px 0px #555;
+    border-radius: 10px;   
+}
+
+.dropdown li {
+    padding: 8px 10px;
+    left: 0;
+}
+
+.dropdown li a {
+    transition: 1s;
+}
+
+.dropdown li a:hover {
+    color: #4a7cd2;
+
+}
+
+.menu li:hover>ul {
+    display: block;
+}
+
+.button a {
+    padding: 12px 20px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 10px;
+    letter-spacing: 1px;
+    background: #4a7cd2;
+    transition: 0.5s;
+    margin-right: 30px;
+
+}
+
+.button i {
+    font-size: 20px;
+    color: #93a0a6;
+}
+
+.button a:hover {
+    background: #294e8e;
+    color: #fff;
+}
+
+/* nav bar :end */
+
+/* hero section :start */
+.hero-main {
+    padding: 70px 0px 0px 0px;
+}
+
+.dant-imag img {
+    width: 100%;
+    position: relative;
+    margin-top: 70px;
+    margin-left: 50px;
+}
+
+.p-1 {
+    font-size: 16px;
+    color: #4a7cd2;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0px 0px 16px;
+}
+
+.hero-main h1 {
+    font-size: 60px;
+    margin: 0px 0px 16px;
+    color: #10244b;
+    width: 110%;
+    line-height: 70px;
+    letter-spacing: 1px;
+    font-family: 'Jos';
+}
+
+.p-2 {
+    font-size: 16px;
+    color: #93a0a6;
+    font-weight: 500;
+    letter-spacing: 1px;
+    line-height: 30px;
+    margin: 0px 0px 30px 0px;
+}
+
+.hero-main a {
+    border-radius: 10px;
+    background: #4a7cd2;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+    padding: 12px 30px;
+    transition: 0.5s;
+}
+
+.hero-main a:hover {
+    background: #294e8e;
+    color: #fff;
+}
+
+.rate {
+    margin: 50px 0px;
+    border-top: 1px solid #93a0a6;
+    padding-top: 20px;
+}
+
+.rate p {
+    font-size: 17px;
+    padding-right: 13px;
+}
+
+.rate span {
+    font-size: 17px;
+    padding-right: 13px;
+}
+
+
+.card-1 {
+    position: absolute;
+    margin: 400px 0px 0px 950px;
+    border-radius: 10px;
+    background: #000a5b;
+    padding: 30px 20px;
+    color: #fff;
+}
+
+.card-1 i {
+    font-size: 50px;
+    margin-right: 5px;
+}
+
+.card-con h2 {
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.card-con p {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.card-2 {
+    position: absolute;
+    border-radius: 10px;
+    margin: 530px 0px 0px 600px;
+    background: #fff;
+    box-shadow: 0px 0px 8px 0px #000;
+    padding: 30px 20px;
+    color: #000;
+}
+
+.card-2 i {
+    font-size: 50px;
+    margin-right: 5px;
+    color: #4a7cd2;
+}
+
+.card-con-1 h2 {
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.card-con-1 p {
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #93a0a6;
+}
+
+/* hero  section :end */
+
+
+/* second hero section :start */
+.sec-main {
+    padding: 70px 0px;
+}
+
+.img-1 {
+    width: 250px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    margin-left: 100px;
+}
+
+.img-2 {
+    width: 350px;
+    border-radius: 20px;
+    margin-right: 20px;
+}
+
+.img-3 {
+    width: 300px;
+    margin-top: 100px;
+    border-radius: 20px;
+}
+
+
+.sec-con {
+    margin: 70px 0px 0px 30px;
+}
+
+.sec-p-1 {
+    color: #4a7cd2;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.sec-con h2 {
+    font-size: 48px;
+    letter-spacing: 1px;
+    color: #10244b;
+    font-weight: bold;
+    font-family: 'Jos';
+    line-height: 50px;
+    margin: 0px 0px 20px;
+}
+
+.sec-p-2 {
+    color: #93a0a6;
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-weight: 550;
+    margin: 0px 0px 20px;
+}
+
+.m-2 {
+    margin-left: 20px;
+}
+
+.sec-con ul li {
+    font-size: 14px;
+    color: #10244b;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.sec-con ul {
+    margin-bottom: 30px;
+}
+
+.sec-con ul li i {
+    color: #4a7cd2;
+    font-weight: bold;
+    font-size: 15px;
+    padding-right: 10px;
+}
+
+.sec-con a {
+    border-radius: 10px;
+    background: #4a7cd2;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+    padding: 13px 30px;
+    transition: 0.5s;
+}
+
+.sec-con a:hover {
+    background: #294e8e;
+    color: #fff;
+}
+
+/* second hero section :end */
+
+/* therd hero section :start */
+
+.therd-main {
+    margin: 0px 140px 100px 140px;
+}
+
+.thred-card-1 {
+    margin-right: 50px;
+}
+
+.thred-card-1 img {
+    width: 80px;
+    margin: 0px 0px 16px;
+}
+
+.thred-card-1 h3 {
+    font-size: 20px;
+    color: #10244b;
+    margin: 0px 0px 10px;
+    letter-spacing: 1px;
+}
+
+.thred-card-1 p {
+    font-size: 16px;
+    color: #93a0a6;
+    letter-spacing: 1px;
+    width: 100%;
+    line-height: 20px;
+    font-weight: 500;
+    margin: 0px 0px 30px;
+}
+
+.thred-card-1 a {
+    font-size: 18px;
+    color: #4a7cd2;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.5s;
+    margin-left: 0px;
+    border: 1px solid #4a7cd2;
+    padding: 7px 10px;
+    border-radius: 30px;
+}
+
+.thred-card-1 a i {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+.thred-card-1 a:hover {
+    color: #10244b;
+    border: 1px solid #10244b;
+}
+
+/* therd hero section :end */
+
+/* for hero section :start */
+
+.for-main {
+    margin: 0px 140px 100px 130px;
+    padding: 120px 0px;
+}
+
+.center-con {
+    text-align: center !important;
+}
+
+.center-con .for-p-1 {
+    color: #4a7cd2;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin: 0px 0px 16px;
+}
+
+.center-con h2 {
+    font-size: 48px;
+    color: #10244b;
+    letter-spacing: 1px;
+    font-family: 'Jos';
+    margin: 0px 0px 16px;
+}
+
+.center-con .for-p-2 {
+    font-size: 16px;
+    color: #93a0a6;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin: 0px 0px 90px;
+}
+
+.pos-rel {
+    position: relative;
+}
+
+.pos-abs {
+    position: absolute;
+    margin-top: -110px;
+    margin-left: 20px;
+    padding: 15px 45px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px 0px #93a0a6;
+    text-align: center;
+}
+
+.for-card img {
+    width: 300px;
+    border-radius: 20px;
+}
+
+.pos-abs h4 {
+    font-size: 20px;
+    color: #10244b;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.pos-abs p {
+    margin: 0px 0px 8px;
+    color: #93a0a6;
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+
+.pos-abs-2 {
+    position: absolute;
+    margin-top: -110px;
+    margin-left: 20px;
+    padding: 15px 64px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px 0px #93a0a6;
+    text-align: center;
+}
+
+.pos-abs-2 h4 {
+    font-size: 20px;
+    color: #10244b;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.pos-abs-2 p {
+    margin: 0px 0px 8px;
+    color: #93a0a6;
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+
+.for-card {
+    margin-right: 20px;
+}
+
+
+.rating-hos {
+    margin: 80px 0px 0px 0px;
+    text-align: center;
+}
+
+.rating-hos h2 {
+    color: #10244b;
+    font-size: 40px;
+    margin-bottom: 10px;
+    font-family: 'Jos';
+    font-weight: 500;
+}
+
+.rating-hos p {
+    color: #93a0a6;
+    font-weight: 500;
+    font-size: 17px;
+}
+
+/* for hero section :end */
+
+/* five hero section :start */
+
+.five-main {
+    margin:0px 140px 0px 0px;
+}
+
+.five-main p {
+    font-size: 16px;
+    color: #4a7cd2;
+    letter-spacing: 1px;
+    font-weight: bold;
+    margin: 0px 0px 20px;
+}
+
+.five-main h2 {
+    font-size: 48px;
+    color: #10244b;
+    letter-spacing: 1px;
+    font-weight: bold;
+    line-height: 50px;
+    width: 70%;
+    font-family: 'Jos';
+}
+
+.five-ques p {
+    font-size: 17px;
+    padding: 15px 0px 20px 0px;
+    color: #35404e;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #35404e44;
+    width: 150%;
+}
+
+/* five hero section :end */
+
+/* six hero  section :start */
+
+.six-img {
+    margin: 0px 130px 0px 130px;
+    margin-top: 100px;
+    position: absolute;
+    overflow: hidden !important;
+
+}
+
+.card-img-man img {
+    width: 100%;
+    border-radius: 20px;
+    position: relative;
+    transition: transform 0.5s ease;
+}
+
+.six-img:hover img {
+    transform: scale(1.1);
+    border-radius: 20px;
+}
+
+.icon i {
+    position: absolute;
+    margin-top: -20rem;
+    margin-left: 35rem;
+    font-size: 30px;
+    border: 2px solid #fff;
+    color: #fff;
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    line-height: 120px;
+    transition: 1s;
+}
+
+.icon i:hover {
+    background: #4a7cd2;
+    color: #fff;
+    border: none;
+}
+
+/* six hero  section :end */
+
+/* seven hero section :start */
+.seven-main {
+    position: relative;
+    margin-top: 35rem;
+    text-align: center;
+    padding: 200px 0px 100px 0px;
+}
+
+.sev-p-1 {
+    font-size: 16px;
+    color: #4a7cd2;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0px 0px 16px;
+}
+
+.sev-first-con h2 {
+    font-size: 48px;
+    color: #10244b;
+    letter-spacing: 1px;
+    margin: 0px 0px 20px;
+    font-family: 'Jos';
+}
+
+.sev-p-2 {
+    font-size: 16px;
+    color: #93a0a6;
+    margin: 0px 0px 100px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    line-height: 25px;
+}
+
+.sev-card {
+    width: 26%;
+    box-shadow: 0px 0px 10px 0px #93a0a6;
+    padding: 40px;
+    position: relative;
+    margin: 0px 50px;
+    border-radius: 20px;
+}
+
+.sev-card img {
+    width: 80px;
+    border-radius: 50%;
+    margin: 0px 0px 16px;
+}
+
+.sev-card h2 {
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #10244b;
+}
+
+.sev-card p {
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #93a0a6;
+    font-weight: bold;
+    margin: 0px 0px 20px;
+}
+
+.sev-card-p p {
+    line-height: 23px;
+    font-size: 16px;
+
+}
+
+.sev-icon {
+    position: absolute;
+    margin-top: -300px;
+}
+
+.sev-icon i {
+    font-size: 40px;
+    color: #4a7cd2;
+}
+
+/* seven hero section :end */
+
+/* footer section :start */
+.bg-footer {
+    background: #071630;
+}
+
+.foot-main {
+    margin: 0px 140px 0px 140px;
+    color: #fff;
+    padding: 100px 0px;
+}
+
+.foot-1 img {
+    width: 140px;
+    margin: 0px 0px 20px;
+}
+
+.foot-1 p {
+    font-size: 16px;
+    color: #ffffff99;
+    margin: 0px 0px 30px;
+    letter-spacing: 1px;
+    width: 50%;
+}
+
+.icon-foot i {
+    font-size: 20px;
+    width: 36px;
+    line-height: 36px;
+    height: 36px;
+    text-align: center !important;
+    transition: 1s;
+    margin: 0.3px 0.3px;
+    border-radius: 5px;
+}
+
+.icon-foot i:hover {
+    border: 2px solid #fff;
+    background: #fff;
+    color: #555;
+
+}
+
+.foot-1 {
+    margin-right: 50px;
+}
+
+.foot-2 {
+    margin-right: 50px;
+}
+
+.foot-2 h3 {
+    font-size: 18px;
+    color: #fff;
+    margin: 0px 0px 20px;
+}
+
+.foot-2 ul li {
+    margin-bottom: 19px;
+}
+
+.foot-2 ul li a {
+    color: #ffffff99;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+
+.foot-2 ul li a:hover,
+.foot-3 ul li a:hover {
+    color: #4a7cd2;
+}
+
+.foot-3 {
+    margin-right: 50px;
+}
+
+
+.foot-3 h3 {
+    font-size: 18px;
+    color: #fff;
+    margin: 0px 0px 20px;
+}
+
+.foot-3 ul li {
+    margin-bottom: 19px;
+}
+
+.foot-3 ul li a {
+    color: #ffffff99;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.foot-4 {
+    margin-right: 50px;
+}
+
+.foot-4 h3 {
+    font-size: 18px;
+    margin: 0px 0px 20px;
+}
+
+.foot-con-1 h4 {
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.foot-con-1 p {
+    font-size: 17px;
+    width: 110%;
+    margin-bottom: 20px;
+    color: #ffffff99;
+}
+
+.foot-con-1 h4 i {
+    margin-right: 10px;
+    color: #4a7cd2;
+}
+
+/* footer section :end */
+
+/* sec foot :start */
+.sec-foot-main {
+    padding: 30px 0px;
+    margin: 0px 140px 0px 140px;
+}
+
+.sec-foot-main p {
+    font-size: 17px;
+    color: #ffffff99;
+    margin-right: 40rem;
+}
+
+.sec-foot-op ul li a {
+    color: #ffffff99;
+    font-size: 17px;
+}
+
+.sec-foot-op ul li a:hover {
+    color: #4a7cd2;
+}
+
+.sec-foot-op ul li {
+    padding-right: 20px;
+}
+
+
+/* sec foot :end */
